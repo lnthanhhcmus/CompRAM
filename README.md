@@ -1,5 +1,6 @@
-# CompRAM
-This is the source code for the paper titled 'Integrating Complex Embeddings in a Relation-based Attention Mechanism for Knowledge Graph Link Prediction,' which is currently under review.
+# ComplexGAT: Complex Graph Attention Networks for Link Prediction in Knowledge Graphs
+
+PyTorch implementation of ComplexGAT
 
 ## Dependencies
 - Python 3.7.11
@@ -12,10 +13,10 @@ This is the source code for the paper titled 'Integrating Complex Embeddings in 
 ## Training a model
 ```bash
 # FB15k-237
-sh compram_fb15k237.sh
+sh complexgat_fb15k237.sh
 
 # WN18RR
-sh compram_wn18rr.sh
+sh complexgat_wn18rr.sh
 ```
 
 ## Acknowledgement
